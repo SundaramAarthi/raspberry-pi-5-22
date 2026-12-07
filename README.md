@@ -72,9 +72,9 @@ Copy the files in `code/` and the model to `/home/aarthi/tomato/` and name the m
 | `full_machine_stop.py` | **Final program**: Dobot + camera + model + belt + flaps, stops the belt under the camera |
 | `full_machine.py` | Earlier full program (classifies while the belt is moving) |
 | `sorter.py` | Camera + model + belt + flaps, without the Dobot |
-| `pick_place_test.py`, `get_pose.py`, `suction_test.py` | Dobot tests |
 | `belt_test.py`, `stop_belt.py` | Start / stop the conveyor |
-| `kick_test.py`, `test_photo.py` | Early flap and model tests |
+| `kick_test.py`, `test_photo.py`, `capture_photos.sh` | Early flap, model and photo-capture tests |
+| `flap_angles.json` | Angles from the early single-flap gate |
 
 ### Run
 
@@ -104,6 +104,24 @@ Open `full_machine_stop.py` in Thonny and click **Run**.
 - Live on the belt with the final model: Ripe about 0.93–0.97, Unripe about 0.97, Rotten up to 0.99
 - Full cycle working: the Dobot loads, the camera classifies and the flaps sort
 - Known limits: Ripe and Rotten are sometimes confused (both red); results depend on lighting and on what is in the camera view, so the model was retrained with photos from the final set-up
+
+## Videos
+
+All videos are on YouTube (unlisted).
+
+**Full machine**
+- Ripe sort: https://youtu.be/YgiaIoACyc0
+- Unripe sort: https://youtu.be/8fTPk0TchuY
+- Rotten sort: https://youtu.be/pKMkcK4Wogo
+
+**Part tests**
+- Belt moving check: https://youtu.be/WKhOz71AZ2g
+- Dobot movement check: https://youtube.com/shorts/og1ElHbomTk
+- Suction power test check: https://youtube.com/shorts/5P5bpVusdg0
+- Test servo for ripe: https://youtube.com/shorts/CCUOxvDkxy4
+- Servo flapper move check: https://youtube.com/shorts/ev6sSBW_XRE
+- Two servo movement check: https://youtube.com/shorts/vCpDa5R85yQ
+- Final two servo flapper test: https://youtube.com/shorts/hTvYxyRRAaY
 
 ## Model history
 
